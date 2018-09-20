@@ -1,6 +1,6 @@
 ### Installation
 
-1. Make sure you're using PHP (+mongodb module) 7.1 or higher and have [composer](https://getcomposer.org/)installed
+1. Make sure you're using PHP (+mongodb module) 7.1 or higher and have [composer](https://getcomposer.org/) installed
 1. Clone repository: `git clone https://github.com/adshares/ads-operator.git`
 1. Create a configuration file `.env` based on `.env.dist` in the root of the application
 1. Create Behat configuration file `behat.yml` based on `behat.yml.dist` in the root of the application
