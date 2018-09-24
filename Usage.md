@@ -9,6 +9,6 @@ To import data run the command below:
 
 ### ADS Operator REST API
 
-API documentation is available at `http://OPERATOR_URL/api/doc`
+All endpoints are described on the API documentation page: `http://OPERATOR_URL/api/doc` (e.g. `http://ads-operator.ads/api/doc`)
 
 Official documentation is still in progress.
