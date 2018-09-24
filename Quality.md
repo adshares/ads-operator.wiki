@@ -23,3 +23,10 @@ One command can be used to run all tools above:
 ```
 composer qa-check
 ```
+
+You can also run all commands separately:
+* `security-checker security:check`
+* `parallel-lint --no-colors --blame --exclude vendor .`
+* `phpcs -s --standard=PHPCompatibility src tests`
+* `phpcs -s --standard=PSR2 src tests`
+* `phpstan --no-ansi --no-progress analyse -c phpstan.neon -l 7 src tests`
